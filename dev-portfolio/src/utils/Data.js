@@ -24,13 +24,13 @@ import PROJECT_IMG_1 from "../assets/images/banking.jpg";
 import PROJECT_IMG_2 from "../assets/images/bookmark.jpg";
 import PROJECT_IMG_3 from "../assets/images/calculator.png";
 import PROJECT_IMG_4 from "../assets/images/cloudFiles.png";
-import PROJECT_IMG_5 from "../assets/images/FoodUI";
-import PROJECT_IMG_6 from "../assets/images/news";
+import PROJECT_IMG_5 from "../assets/images/FoodUI.jpg";
+import PROJECT_IMG_6 from "../assets/images/news.jpg";
 import PROJECT_IMG_7 from "../assets/images/project4.jpg";
 import PROJECT_IMG_8 from "../assets/images/todos.jpg";
 import PROJECT_IMG_9 from "../assets/images/world-countries.jpg";
 
-export const SKILLS_cATEGORY = [
+export const SKILLS_CATEGORY = [
   {
     title: "Frontend",
     icon: Code2,
@@ -230,7 +230,7 @@ export const JOURNEY_STEPS = [
     description:
       "Completed an Advanced Diploma in Software Engineering, gaining comprehensive knowledge in software development.",
     icon: Briefcase,
-    color: "bg-blue-500",
+    color: "bg-green-500",
   },
   {
     year: "2023",
@@ -239,7 +239,7 @@ export const JOURNEY_STEPS = [
     description:
       "Worked as a Mobile Developer, creating cross-platform mobile applications using Flutter.",
     icon: Rocket,
-    color: "bg-blue-500",
+    color: "bg-orange-500",
   },
   {
     year: "2025",
@@ -248,7 +248,7 @@ export const JOURNEY_STEPS = [
     description:
       "Graduated with honors in Information Technology and Business Information Systems, combining technical skills with business acumen.",
     icon: GraduationCap,
-    color: "bg-blue-500",
+    color: "bg-purple-500",
   },
 
 ];
