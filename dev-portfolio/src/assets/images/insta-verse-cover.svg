@@ -1,0 +1,164 @@
+<svg width="1200" height="720" viewBox="0 0 1200 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="720" rx="36" fill="#09090F"/>
+  <rect width="1200" height="720" rx="36" fill="url(#bgGlow)"/>
+  <circle cx="962" cy="126" r="214" fill="url(#warmGlow)" fill-opacity="0.55"/>
+  <circle cx="234" cy="676" r="250" fill="url(#coolGlow)" fill-opacity="0.42"/>
+  <circle cx="1036" cy="596" r="168" fill="#DD2A7B" fill-opacity="0.16"/>
+  <circle cx="170" cy="134" r="114" fill="#7C3AED" fill-opacity="0.18"/>
+
+  <rect x="88" y="66" width="436" height="588" rx="52" fill="#12131A" stroke="rgba(255,255,255,0.12)" stroke-width="2"/>
+  <rect x="106" y="88" width="400" height="544" rx="38" fill="#05070D"/>
+  <rect x="236" y="102" width="138" height="16" rx="8" fill="rgba(255,255,255,0.16)"/>
+
+  <rect x="130" y="138" width="352" height="54" rx="22" fill="rgba(255,255,255,0.06)"/>
+  <rect x="152" y="151" width="34" height="34" rx="12" fill="url(#iconFill)"/>
+  <path d="M162 168C162 162.477 166.477 158 172 158H176C181.523 158 186 162.477 186 168V168C186 173.523 181.523 178 176 178H172C166.477 178 162 173.523 162 168V168Z" stroke="white" stroke-width="2.5"/>
+  <circle cx="182.5" cy="161.5" r="2.5" fill="white"/>
+  <rect x="202" y="154" width="116" height="10" rx="5" fill="rgba(255,255,255,0.88)"/>
+  <rect x="202" y="172" width="78" height="8" rx="4" fill="rgba(255,255,255,0.38)"/>
+  <circle cx="452" cy="165" r="12" fill="rgba(255,255,255,0.18)"/>
+  <circle cx="452" cy="165" r="3" fill="white"/>
+
+  <circle cx="168" cy="236" r="33" fill="url(#storyRing1)"/>
+  <circle cx="168" cy="236" r="24" fill="#0E1018"/>
+  <circle cx="168" cy="236" r="18" fill="#FCB045"/>
+  <circle cx="246" cy="236" r="33" fill="url(#storyRing2)"/>
+  <circle cx="246" cy="236" r="24" fill="#0E1018"/>
+  <circle cx="246" cy="236" r="18" fill="#DD2A7B"/>
+  <circle cx="324" cy="236" r="33" fill="url(#storyRing3)"/>
+  <circle cx="324" cy="236" r="24" fill="#0E1018"/>
+  <circle cx="324" cy="236" r="18" fill="#515BD4"/>
+  <circle cx="402" cy="236" r="33" fill="url(#storyRing4)"/>
+  <circle cx="402" cy="236" r="24" fill="#0E1018"/>
+  <circle cx="402" cy="236" r="18" fill="#F77737"/>
+  <rect x="139" y="281" width="58" height="8" rx="4" fill="rgba(255,255,255,0.64)"/>
+  <rect x="217" y="281" width="58" height="8" rx="4" fill="rgba(255,255,255,0.64)"/>
+  <rect x="295" y="281" width="58" height="8" rx="4" fill="rgba(255,255,255,0.64)"/>
+  <rect x="373" y="281" width="58" height="8" rx="4" fill="rgba(255,255,255,0.64)"/>
+
+  <rect x="130" y="314" width="352" height="278" rx="30" fill="#0F1118"/>
+  <rect x="146" y="330" width="320" height="40" rx="18" fill="rgba(255,255,255,0.06)"/>
+  <circle cx="174" cy="350" r="14" fill="url(#storyRing2)"/>
+  <circle cx="174" cy="350" r="10" fill="#11131A"/>
+  <rect x="198" y="342" width="104" height="10" rx="5" fill="rgba(255,255,255,0.86)"/>
+  <rect x="198" y="359" width="72" height="8" rx="4" fill="rgba(255,255,255,0.34)"/>
+  <circle cx="442" cy="350" r="3" fill="white"/>
+  <circle cx="430" cy="350" r="3" fill="white"/>
+  <circle cx="418" cy="350" r="3" fill="white"/>
+
+  <rect x="146" y="384" width="320" height="176" rx="24" fill="url(#postFill)"/>
+  <circle cx="386" cy="436" r="58" fill="rgba(255,255,255,0.14)"/>
+  <path d="M242 515C267.2 469.2 306.8 444.667 361 441.4C398.6 439.133 433.933 449.333 467 472V560H146V531.2C175.2 524.533 207.2 519.133 242 515Z" fill="rgba(8,10,17,0.5)"/>
+  <path d="M183 468L230 426L276 458L327 411L381 453L426 427L466 463" stroke="rgba(255,255,255,0.9)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="220" cy="418" r="20" fill="rgba(255,255,255,0.18)"/>
+
+  <path d="M174 585L189.12 570.561C190.484 569.259 192.637 569.259 194.001 570.561L209.121 585" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M180 575.5C180 570.253 184.253 566 189.5 566C192.885 566 195.856 567.77 197.549 570.431C199.241 567.77 202.213 566 205.598 566C210.845 566 215.098 570.253 215.098 575.5C215.098 577.91 214.196 580.232 212.569 582.011L197.549 598L182.529 582.011C180.902 580.232 180 577.91 180 575.5Z" fill="white"/>
+  <path d="M242 577C242 570.373 247.373 565 254 565H270C276.627 565 282 570.373 282 577V591C282 597.627 276.627 603 270 603H254C247.373 603 242 597.627 242 591V577Z" stroke="white" stroke-width="2.4"/>
+  <path d="M295 600L309 586.8C312.053 583.923 316.827 583.923 319.88 586.8L333.88 600" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M303 584L302.651 573.162C302.563 570.425 304.749 568.144 307.487 568.116L323.224 567.952C325.962 567.924 328.193 570.16 328.108 572.898L327.786 583.2" stroke="white" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M361 567V603" stroke="white" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M347 581H375" stroke="white" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M390 567H433" stroke="white" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M390 585H427" stroke="white" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M390 603H419" stroke="white" stroke-width="2.4" stroke-linecap="round"/>
+
+  <rect x="572" y="108" width="538" height="200" rx="34" fill="rgba(8,10,17,0.72)" stroke="rgba(255,255,255,0.1)" stroke-width="2"/>
+  <rect x="606" y="142" width="74" height="74" rx="24" fill="url(#iconFill)"/>
+  <path d="M628 181C628 169.954 636.954 161 648 161H651C662.046 161 671 169.954 671 181V181C671 192.046 662.046 201 651 201H648C636.954 201 628 192.046 628 181V181Z" stroke="white" stroke-width="5"/>
+  <circle cx="662" cy="169" r="5.6" fill="white"/>
+  <text x="700" y="170" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="700">INSTA VERSE</text>
+  <text x="700" y="214" fill="rgba(255,255,255,0.72)" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="500">Flutter social app inspired by the Instagram product style</text>
+  <rect x="700" y="244" width="128" height="34" rx="17" fill="rgba(255,255,255,0.1)"/>
+  <text x="729" y="267" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">Flutter</text>
+  <rect x="842" y="244" width="138" height="34" rx="17" fill="rgba(255,255,255,0.1)"/>
+  <text x="871" y="267" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">Firebase</text>
+  <rect x="994" y="244" width="88" height="34" rx="17" fill="rgba(255,255,255,0.1)"/>
+  <text x="1019" y="267" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">DMs</text>
+
+  <rect x="572" y="334" width="256" height="258" rx="30" fill="rgba(8,10,17,0.72)" stroke="rgba(255,255,255,0.1)" stroke-width="2"/>
+  <text x="606" y="386" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">Stories + Feed</text>
+  <rect x="606" y="412" width="188" height="14" rx="7" fill="rgba(255,255,255,0.24)"/>
+  <rect x="606" y="438" width="168" height="14" rx="7" fill="rgba(255,255,255,0.14)"/>
+  <rect x="606" y="474" width="188" height="92" rx="22" fill="url(#miniCard1)"/>
+  <circle cx="642" cy="520" r="20" fill="rgba(255,255,255,0.16)"/>
+  <path d="M626 534L641 520L653 528L667 510L697 542" stroke="rgba(255,255,255,0.95)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="752" cy="444" r="22" fill="url(#storyRing1)"/>
+  <circle cx="752" cy="444" r="15" fill="#11131A"/>
+  <circle cx="700" cy="444" r="22" fill="url(#storyRing2)"/>
+  <circle cx="700" cy="444" r="15" fill="#11131A"/>
+  <circle cx="648" cy="444" r="22" fill="url(#storyRing3)"/>
+  <circle cx="648" cy="444" r="15" fill="#11131A"/>
+
+  <rect x="854" y="334" width="256" height="122" rx="30" fill="rgba(8,10,17,0.72)" stroke="rgba(255,255,255,0.1)" stroke-width="2"/>
+  <text x="888" y="384" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">Messages</text>
+  <rect x="888" y="410" width="146" height="14" rx="7" fill="rgba(255,255,255,0.24)"/>
+  <rect x="888" y="435" width="114" height="14" rx="7" fill="rgba(255,255,255,0.14)"/>
+  <circle cx="1052" cy="396" r="18" fill="url(#iconFill)"/>
+  <path d="M1044 400H1060" stroke="white" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M1052 392V408" stroke="white" stroke-width="2.4" stroke-linecap="round"/>
+
+  <rect x="854" y="470" width="256" height="122" rx="30" fill="rgba(8,10,17,0.72)" stroke="rgba(255,255,255,0.1)" stroke-width="2"/>
+  <text x="888" y="520" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">Media Uploads</text>
+  <rect x="888" y="546" width="162" height="14" rx="7" fill="rgba(255,255,255,0.24)"/>
+  <rect x="888" y="571" width="134" height="14" rx="7" fill="rgba(255,255,255,0.14)"/>
+  <rect x="1038" y="514" width="38" height="38" rx="12" fill="rgba(255,255,255,0.1)"/>
+  <path d="M1049 533.5L1058.5 524L1066 531.5L1078 519.5" stroke="white" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <defs>
+    <linearGradient id="bgGlow" x1="72" y1="48" x2="1100" y2="694" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1B1035"/>
+      <stop offset="0.34" stop-color="#2A0E36"/>
+      <stop offset="0.68" stop-color="#1A1C45"/>
+      <stop offset="1" stop-color="#09090F"/>
+    </linearGradient>
+    <radialGradient id="warmGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(962 126) rotate(90) scale(214)">
+      <stop stop-color="#FEDA77"/>
+      <stop offset="0.45" stop-color="#F58529"/>
+      <stop offset="0.78" stop-color="#DD2A7B"/>
+      <stop offset="1" stop-color="#DD2A7B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="coolGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(234 676) rotate(90) scale(250)">
+      <stop stop-color="#515BD4"/>
+      <stop offset="0.6" stop-color="#8134AF"/>
+      <stop offset="1" stop-color="#8134AF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="iconFill" x1="152" y1="151" x2="186" y2="185" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FEDA77"/>
+      <stop offset="0.28" stop-color="#F58529"/>
+      <stop offset="0.64" stop-color="#DD2A7B"/>
+      <stop offset="1" stop-color="#515BD4"/>
+    </linearGradient>
+    <linearGradient id="storyRing1" x1="135" y1="203" x2="201" y2="269" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FEDA77"/>
+      <stop offset="0.45" stop-color="#F77737"/>
+      <stop offset="1" stop-color="#C13584"/>
+    </linearGradient>
+    <linearGradient id="storyRing2" x1="213" y1="203" x2="279" y2="269" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FCAF45"/>
+      <stop offset="0.52" stop-color="#DD2A7B"/>
+      <stop offset="1" stop-color="#8134AF"/>
+    </linearGradient>
+    <linearGradient id="storyRing3" x1="291" y1="203" x2="357" y2="269" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FEDA77"/>
+      <stop offset="0.48" stop-color="#E1306C"/>
+      <stop offset="1" stop-color="#515BD4"/>
+    </linearGradient>
+    <linearGradient id="storyRing4" x1="369" y1="203" x2="435" y2="269" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F58529"/>
+      <stop offset="0.6" stop-color="#DD2A7B"/>
+      <stop offset="1" stop-color="#833AB4"/>
+    </linearGradient>
+    <linearGradient id="postFill" x1="166" y1="392" x2="454" y2="560" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#515BD4"/>
+      <stop offset="0.38" stop-color="#8134AF"/>
+      <stop offset="0.72" stop-color="#DD2A7B"/>
+      <stop offset="1" stop-color="#F77737"/>
+    </linearGradient>
+    <linearGradient id="miniCard1" x1="606" y1="474" x2="794" y2="566" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#833AB4"/>
+      <stop offset="0.52" stop-color="#FD1D1D"/>
+      <stop offset="1" stop-color="#FCAF45"/>
+    </linearGradient>
+  </defs>
+</svg>
